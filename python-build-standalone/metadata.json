@@ -8,6 +8,12 @@
       "required": true,
       "value": "${installPath}/bin",
       "visibility": "public"
+    },
+    {
+      "key": "PYTHONPYCACHEPREFIX",
+      "type": "default",
+      "value": "${self.dataPath}/pycache",
+      "visibility": "public"
     }
   ]
 }
